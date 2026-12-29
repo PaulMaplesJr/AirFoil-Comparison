@@ -263,7 +263,7 @@ The simulation identifies the maximum lift coefficient within each aerodynamic d
 MATLAB's `fminbnd` function is applied to the negative interpolated lift coefficient near the sampled peak to estimate the stall angle.
 
 $$
-\alpha_{stall} = \underset{\alpha}{\operatorname{argmax}}\ C_L(\alpha)
+\alpha_{stall} = \arg\max_{\alpha} C_L(\alpha)
 $$
 
 The estimated stall angle separates the pre-stall and post-stall operating regions and establishes the maximum modeled lift capability.
